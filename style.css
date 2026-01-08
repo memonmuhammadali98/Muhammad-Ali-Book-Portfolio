@@ -435,7 +435,7 @@ body {
 .top-logo {
     position: fixed;
     top: 40px;
-    left: 210px;
+    left: 190px;
     z-index: 999;
 }
 
@@ -443,3 +443,50 @@ body {
     width: 60px;   /* logo size */
     height: auto;
 }
+
+body {
+    transform: scale(0.93);
+    transform-origin: top center;
+    width: 100%;
+}
+
+.nextprev-btn {
+    position: absolute;
+    bottom: 0.9rem;
+    right: 1.5rem;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid var(--main-color); /* ✅ BORDER ADDED */
+    border-radius: 50%;                  /* ✅ ROUND */
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* LEFT arrow */
+.nextprev-btn.back {
+    left: 1.5rem;
+    right: auto;
+}
+
+/* Arrow icon */
+.nextprev-btn i {
+    font-size: 1.5rem;
+    color: var(--main-color);
+}
+
+/* Hover effect */
+.nextprev-btn:hover {
+    background: var(--main-color);
+}
+
+.nextprev-btn:hover i {
+    color: #fff;
+}
+
